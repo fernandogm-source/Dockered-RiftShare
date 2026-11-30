@@ -1,5 +1,6 @@
 # 1. Imagen base: Alpine con Node.js 26 ya instalado
 FROM node:26-alpine
+LABEL org.opencontainers.image.source=https://github.com/fernandogm-source/Dockered-RiftShare
 
 # 2. Carpeta de trabajo dentro de la imagen (backend/ va dentro de /app)
 WORKDIR /app/backend
