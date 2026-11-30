@@ -3,8 +3,8 @@
 Aplicación web (Express 5 + PostgreSQL) con catálogo, colección, perfil y panel de administración.
 
 Imágenes publicadas en GitHub Container Registry:
-- `ghcr.io/TU_USUARIO_GITHUB/riftshare-app:1.0`: la aplicación
-- `ghcr.io/TU_USUARIO_GITHUB/riftshare-postgres:1.0`: PostgreSQL 18 con el catálogo inicial
+- `ghcr.io/fernandogm-source/riftshare-app:1.0`: la aplicación
+- `ghcr.io/fernandogm-source/riftshare-postgres:1.0`: PostgreSQL 18 con el catálogo inicial
 
 ## Requisitos
 
@@ -13,7 +13,7 @@ Solo Docker Desktop (con Docker Compose). No hace falta instalar Node.js ni Post
 ## Puesta en marcha
 
 ```powershell
-git clone https://github.com/TU_USUARIO_GITHUB/riftshare-docker.git
+git clone https://github.com/fernandogm-source/dockered-riftshare.git
 cd riftshare-docker
 Copy-Item .env.example .env   # edita .env y pon tu propia contraseña y JWT_SECRET
 docker compose pull
