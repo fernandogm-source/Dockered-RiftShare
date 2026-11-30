@@ -1,0 +1,9 @@
+node_modules
+.env
+.git
+*.md
+Dockerfile
+.dockerignore
+compose.yml
+postgres
+cards.json

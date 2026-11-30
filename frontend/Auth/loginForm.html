@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiftShare</title>
+    <link rel="shortcut icon" href="/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <img src="/img/RiftShare-cropped.svg" alt="RiftShare">
+        </div>
+    </header>
+    <main class="main-loginRegister">
+        <div id="loginRegister">
+            <div class="logo-container">
+                <img src="/img/RiftShare-cropped.svg" alt="RiftShare">
+            </div>
+            <h1>INICIAR SESIÓN</h1>
+            <form id="login">
+                <label for="email">Email</label><br>
+                <input type="text" id="email"><br>
+                <p id="err-login-email" class="err" hidden></p>
+                <label for="contraseña">Contraseña</label><br>
+                <input type="password" id="contraseña">
+                <p id="err-login-password" class="err" hidden></p>
+                <p id="err-login" class="err" hidden></p>
+                
+                <div id="enviar">
+                    <button type="submit">INICIAR SESIÓN</button>
+                </div>
+            </form>
+            <p class="login-link">No tengo una cuenta: <a href="registerForm.html">Registrarse</a></p>
+        </div>
+    </main>
+    <script type="module" src="login.js"></script>
+</body>
+</html>
